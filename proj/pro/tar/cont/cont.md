@@ -1267,3 +1267,1061 @@ Normas Internacionales de Información Financiera
 ##### 5. Costos
 ##### 6. Gastos
 ##### 7. Resultado integral de financiamiento
+
+
+
+### Rs principios contables 
+
+### Clasificacion de cuentas
+pregunta sobre el futuro:
+##### ¿Esto me va a dar dinero en el futuro o me va a quitar dinero en el futuro?
+Lo que tienes vs. Lo que debes
+
+Imagina que hoy congelas la empresa y miras qué pasará mañana con esa cuenta:
+
+##### 1. Es un ACTIVO si te trae un beneficio futuro: Es algo que ya es tuyo o un derecho que tienes sobre alguien
+En el futuro se convertirá en plata que entra, en un producto que venderás o en un servicio que ya pagaste y vas a disfrutar
+
+Ejemplo: Clientes (te van a pagar), Seguros pagados por adelantado (te van a cubrir sin pagar más), Mercadería (la vas a vender).
+
+
+##### 2. PASIVO si te genera una obligación futura: Es una deuda o un compromiso con alguien de afuera
+En el futuro te obligará a sacar plata de tu bolsillo o a entregar un producto/servicio que ya te pagaron.
+
+Ejemplo: Proveedores (les tienes que pagar), Anticipo de clientes (ya te dieron la plata, ahora les debes el producto o servicio).
+
+
+##### 3. Patrimonio neto: capital. si es la "deuda" con los dueños: Es lo que queda si agarras todos los Activos y pagas todos los Pasivos
+Representa el aporte inicial de los socios y las ganancias que se quedaron dentro de la empresa
+
+
+##### Foto vs pelicula: Estado vs. Movimiento
+##### !!! El error más común es confundir cuentas de Patrimonio (Activo/Pasivo) con cuentas de Resultados (Ingresos/Gastos).
+
+Si es una FOTO (se acumula en el tiempo) \(\rightarrow \)
+Tu cuenta bancaria, tus deudas o tus computadoras no desaparecen porque pase el tiempo
+
+Si es una PELÍCULA (es un evento que ya pasó y se consumió) \(\rightarrow \)
+No lo puedes revender ni recuperar
+
+Ejemplo: La luz que consumiste el mes pasado (Gasto),
+el sueldo por el trabajo que ya hizo un empleado (Gasto),
+o la venta que ya cerraste hoy (Ingreso).
+
+
+
+##### Cuentas tramposas
+
+nombres raros, aplica estas tres pistas visuales:
+
+1. 
+Si el nombre de la cuenta dice...
+Por cobrar" o "Pagado por adelantado
+Casi siempre es
+Activo
+Alguien te debe plata o te debe un servicio
+
+2. 
+"Por pagar" o "Cobrado por adelantado"
+Pasivo
+Tú debes plata o debes entregar un servicio.
+
+3. 
+"Acumulada" o "Previsión / Estimación"
+Regularizadora (va restando)
+Es una cuenta "sombra" que va pegada a un Activo para mostrar cuánto valor perdió
+(ej. desgaste de una máquina o clientes que no van a pagar).
+
+
+##### Gasto o Ingreso.: ¿Ya se consumió o fue una venta hecha?
+
+##### Activo: Me va a entrar plata o un servicio gratis?
+
+##### Pasivo: Tengo que sacar plata o entregar algo a alguien? 
+
+##### Patrimonio Neto: Es plata de los socios o ganancias acumuladas?
+
+
+#### Gasto o Ingreso: Todavía tiene vida útil hacia adelante, o ya se consumió/terminó
+
+1. prueba de la "Revendibilidad o Recupero" (Activo vs. Gasto)
+Ambos suelen implicar que salió dinero (o va a salir), pero la diferencia es qué te quedó a cambio
+
+##### Es ACTIVO si compraste algo que sigue ahí y puedes usar o vender mañana
+##### !!! El valor no se perdió, solo cambió de forma (cambiaste plata por un bien o un derecho).
+
+Ejemplo: Compras una computadora o mercadería. Mañana la tienes en tu oficina y vale plata.
+
+Ejemplo tramposo: Pagas 6 meses de alquiler por adelantado
+Hoy es un Activo, porque durante los próximos 6 meses tienes el derecho a usar el local sin volver a pagar
+
+
+##### Es GASTO si pagaste por algo que ya se consumió y no puedes revender:
+##### !!! El dinero se fue para que el negocio funcionara hoy, pero no queda nada físico ni ningún derecho futuro
+
+Ejemplo: Pagas la factura de luz del mes pasado, el sueldo del empleado por las horas que ya trabajó o el café de la oficina. Ya se usó.
+
+La transformación: Cuando pasa el primer mes de ese alquiler que pagaste por adelantado
+esa parte ya la viviste y se consumió
+deja de ser Activo y se convierte en Gasto
+
+
+2. prueba del "Compromiso Pendiente" (Pasivo vs. Ingreso)
+Ambos suelen implicar que entró dinero (o va a entrar), pero la diferencia es si ya cumpliste tu parte del trato:
+
+##### Es INGRESO si ya te ganaste el dinero: Ya entregaste el producto o ya diste el servicio. No le debes nada a nadie por esa operación.
+Ejemplo: Entregas una mercadería y te la pagan (o te la quedan debiendo).
+Como ya entregaste el producto, la venta ya es tuya → Ingreso
+
+
+##### Es PASIVO si tienes la obligación, no el derecho: Todavía no hiciste el trabajo o todavía tienes que devolver el dinero
+Ejemplo 1 (Préstamo): El banco te deposita $10.000. ¿Es un ingreso? No
+No, porque no te lo ganaste vendiendo nada; lo tienes que devolver → Pasivo.
+
+Ejemplo 2 (Anticipo): Un cliente te paga hoy por un trabajo que harás el mes que viene
+Como aún no trabajaste, le debes ese servicio → Pasivo
+Cuando termines el trabajo el mes que viene, recién ahí pasa a ser Ingreso
+
+
+3. Los casos que más confunden
+
+
+Situación
+
+Alquileres
+##### Si todavía NO pasó / NO se usó. Pagado por adelantado = Activo
+
+##### Si YA pasó / YA se entregó. Mes ya transcurrido = Gasto
+
+
+Seguros
+
+Si todavía NO pasó / NO se usó
+Póliza vigente a futuro = Activo
+
+Si YA pasó / YA se entregó
+Mes de cobertura vencido = Gasto
+
+
+
+Mercadería
+
+Si todavía NO pasó / NO se usó
+Guardada en el depósito = Activo
+
+Si YA pasó / YA se entregó
+Entregada al cliente = Costo/Gasto
+
+
+Cobro a clientes:
+
+Si todavía NO pasó / NO se usó
+Te pagan antes de entregar = Pasivo
+
+Si YA pasó / YA se entregó
+Entregas el producto = Ingreso
+
+
+Dinero recibido
+
+Si todavía NO pasó / NO se usó
+Es un préstamo del banco = Pasivo
+
+Si YA pasó / YA se entregó
+Es por una venta hecha = Ingreso
+
+##### • Activo y Pasivo son saldos vivos (lo que tienes hoy y lo que debes hoy).
+##### • Ingresos y Gastos son historias cerradas (lo que ya vendiste y lo que ya consumiste para lograr esas ventas).
+
+
+
+
+#### Costos
+
+¿Esto va pegado adentro del producto/servicio que vendo, o es parte de la estructura para que exista la empresa?
+
+##### !!! Es COSTO si es la "materia prima" o el ingrediente directo de lo que vendes (se recupera cuando vendes esa unidad).
+
+##### Es GASTO si es el "soporte" de todo el negocio (se consume igual vendas 0 o vendas 1.000 unidades).
+
+
+1. Carrito de compras
+
+Imagina que vendes empanadas:
+• Costo: La masa, la carne, la cebolla, la caja donde va la empanada y el tiempo del cocinero que la armó. Si haces 100 empanadas, necesitas 100 porciones.
+• Gasto: El alquiler del local, la luz de la marquesina, el sueldo del contador, el cartel de la vereda o la comisión del vendedor por cerrar el trato
+
+El giro contable (el "truco" del momento):
+El costo no nace como resultado negativo de una:
+
+primero vive como Activo (en el depósito o en producción), y recién se vuelve "Costo de ventas" (resultado)
+cuando entregas el producto
+
+El gasto, en cambio, suele golpear el período casi de inmediato
+
+
+2. prueba del "¿Qué pasa si mañana cierro la venta?"
+
+##### Mercadería comprada y guardada
+Se comporta como...
+Activo (Costo dormido)
+Por qué en la práctica
+Todavía no se vendió; está esperando comprador.
+
+
+##### Mercadería entregada al cliente
+Se comporta como...
+Costo (de ventas)
+Por qué en la práctica
+Se "liberó" junto con el ingreso de esa venta.
+
+
+##### Publicidad / Marketing
+Se comporta como...
+Gasto
+Por qué en la práctica
+Intenta atraer clientes en general, no entra físicamente en la unidad
+
+
+##### Alquiler de oficina / Administración
+Se comporta como...
+Gasto
+Por qué en la práctica
+Sostiene la operación del mes, no se puede "meter" en un solo ítem.
+
+
+##### Flete para traer mercadería al depósito
+Se comporta como...
+Costo
+Por qué en la práctica
+Forma parte de lo que te costó tener ese producto listo para vender.
+
+
+##### Flete para llevar el pedido a la casa del cliente
+Se comporta como...
+Gasto
+Por qué en la práctica
+Suele tratarse como gasto comercial/de venta (salvo que tu contrato lo integre distinto).
+
+
+
+3. trampa clásica: "Costo" como palabra de todos los días vs. contabilidad
+
+En la calle decimos "me costó caro el alquiler" o "el costo de vivir acá".
+En contabilidad, todo tiene un costo de origen, pero al clasificarlo para reportar
+
+##### Es recuperable en una venta concreta? → Costo (si no se vendió aún, duerme en Activo).
+
+##### Es mantenimiento del sistema/oficina/comercialización? → Gasto (va directo a Resultados del período).
+
+
+
+
+
+### Debe haber
+no significan "deber" ni "tener",
+son simplemente las dos columnas de una balanza (Izquierda = Debe
+
+##### pensar en Origen y Destino del dinero/valor:
+HABER (Derecha) = ¿De DÓNDE salió? (El origen o la fuente).
+DEBE (Izquierda) = ¿A DÓNDE fue a parar? (El destino o el uso).
+
+1. regla de los 2 bandos (El "truco" del espejo)
+Las 5 familias de cuentas que ya conoces se dividen en dos bandos opuestos
+Solo tienes que recordar qué lado sube cada bando:
+
+##### Bando A: Lo que usas o pierdes
+ACTIVOS y GASTOS / COSTOS
+Suben por el DEBE (Izquierda)
+Bajan por el HABER (Derecha)
+
+##### Bando B: De dónde sale la plata
+PASIVOS, PATRIMONIO NETO e INGRESOS
+Suben por el HABER (Derecha)
+Bajan por el DEBE
+
+##### para comprar un Activo o pagar un Gasto (Destino = Debe), el valor tiene que venir de algún lado (Origen = Haber):
+de una venta (Ingreso), de un préstamo (Pasivo), de los dueños (Patrimonio) o sacando plata de la caja (Activo que baja).
+
+
+2. con 3 ejemplos reales
+
+Compras una computadora por $1.000 en efectivo:
+
+##### !!! ¿A dónde fue el valor? (Destino → DEBE): Entró una computadora
+→ Sube tu Activo (Equipos de computación: +$1.000 al Debe).
+
+##### !!! ¿De dónde salió? (Origen → HABER): Salió plata de tu bolsillo
+→ Baja tu Activo (Caja: -$1.000 al Haber).
+
+
+Vendes mercadería por $500 y te la quedan debiendo:
+
+¿De dónde salió el valor? (Origen → HABER): Hiciste una venta
+→ Sube tu Ingreso (Ventas: +$500 al Haber).
+
+¿A dónde fue a parar? (Destino → DEBE): Ganaste el derecho a cobrarle al cliente
+→ Sube tu Activo (Clientes: +$500 al Debe).
+
+
+Pagas la luz del mes por $100 con transferencia bancaria:
+
+¿A dónde fue el valor? (Destino → DEBE): Consumiste electricidad
+→ Sube tu Gasto (Servicios / Luz: +$100 al Debe)
+
+¿De dónde salió? (Origen → HABER): Salió plata del banco
+→ Baja tu Activo (Banco: -$100 al Haber).
+
+
+error clásico
+resumen bancario, el banco dice "Haber" cuando te depositan plata y "Debe" cuando te descuentan
+Eso es porque el banco lleva SU propia contabilidad, no la tuya: para el banco
+tu plata es una deuda que tienen contigo (Pasivo)
+por eso cuando depositas les sube su Pasivo en el Haber
+En tu contabilidad es exactamente al revés.
+
+
+¿Entra un bien, te deben plata o consumiste un gasto?
+→ DEBE - destino.
+
+Sale plata, vendiste algo o asumiste una deuda?
+→ HABER - origen.
+
+prueba infalible: La suma de lo que pones en el Debe siempre tiene que dar exactamente igual a lo que pones en el Haber.
+
+
+
+
+### Partida doble
+en una empresa el dinero y el valor nunca aparecen ni desaparecen por arte de magia
+solo se transforman o cambian de dueño.
+
+Por eso, cada vez que pasa algo, siempre hay dos caras de la misma moneda
+##### de dónde salió el valor (Causa / Origen) y en qué se convirtió (Efecto / Destino).
+
+1. analogía de la "Transferencia
+Imagina que tienes $100 en tu billetera y los pasas a tu cuenta bancaria:
+
+• ¿Eres más rico? No, sigues teniendo $100.
+• Pero la foto cambió: -$100 en Billetera y +$100 en Banco.
+
+##### no puedes anotar solo que entró algo sin anotar de dónde salió
+Si solo anotaras la mitad, perderías el rastro de la plata.
+
+
+2. preguntas deductivas para armar cualquier partida doble
+
+##### 1 Qué pasó primero? (El hecho real):
+Ej. "Compré mercadería por $500 y la pagué mitad en efectivo y mitad la quedé debiendo"
+
+##### 2. Qué recibí o qué consumí? (El Destino → DEBE):
+Recibí mercadería por $500.
+
+##### 3. Cómo lo pagué o de dónde salió? (El Origen → HABER):
+• $250 salieron de mi caja (Caja).
+• $250 salieron de la confianza del proveedor que me fió (Proveedores).
+
+Fíjate que no hace falta que sean solo dos cuentas: pueden ser 3, 4 o 10 cuentas, mientras la suma de un lado empate con la del otro
+
+
+
+3. Los 4 movimientos posibles
+En la práctica, el 99% de las operaciones de una empresa caen en uno de estos cuatro combos:
+
+Lo que pasa en la vida real
+
+1. Cambias una cosa por otra (Ej. Compras un auto al contado)
+Cara 1 (DEBE - Destino)
+Sube un Activo (Auto)
+Cara 2 (HABER - Origen)
+Baja otro Activo (Banco)
+
+2. Compras fiado o pides prestado (Ej. Sacas un préstamo)
+Cara 1 (DEBE - Destino)
+Sube un Activo (Banco)
+Cara 2 (HABER - Origen)
+Sube un Pasivo (Deuda bancaria)
+
+3. Pagas una deuda (Ej. Le pagas al proveedor)
+Cara 1 (DEBE - Destino)
+Baja un Pasivo (Proveedores)
+Cara 2 (HABER - Origen)
+Baja un Activo (Caja)
+
+4. Ganas o gastas plata (Ej. Pagas el alquiler del mes)
+Cara 1 (DEBE - Destino)
+Sube un Gasto (Alquileres)
+Cara 2 (HABER - Origen)
+Baja un Activo (Banco)
+
+
+La partida doble es un sistema antifraude y anti-errores automático:
+##### Si dices "Hoy entraron $1.000 a la caja" (Debe), la partida doble te obliga a responder de dónde salieron
+##### ¿fue una venta (Ingreso)? ¿Un préstamo (Pasivo)? ¿Lo puso el dueño (Capital)?
+Si al final del día el Debe suma $10.000 y el Haber suma $9.800
+sabes al instante que te faltó anotar qué pasó con $200.
+
+
+
+
+
+### Cuenta t
+
+mírala como la ficha individual (o la "alcancía") de cada cosa que tiene o debe la empresa
+Mientras que en la Partida Doble (el libro diario)
+anotas la película día por día mezclando todo lo que pasa,
+la Cuenta T agrupa todo lo que le pasó a una sola cuenta para saber cuánto queda al final
+
+1. forma de "T"
+hoja partida al medio para no mezclar lo que suma con lo que resta:
+
+##### Arriba (el techo de la T): El nombre de la cuenta (ej. Caja, Clientes, Proveedores).
+##### Lado Izquierdo (DEBE-dest): Lo que entra / sube (si es Activo o Gasto) o lo que baja (si es Pasivo, Patrimonio o Ingreso).
+##### Lado Derecho (HABER-orig): Lo que sale / baja (si es Activo o Gasto) o lo que sube (si es Pasivo, Patrimonio o Ingreso).
+
+
+2. analogía de la "Billetera" (Ejemplo práctico con Caja)
+Imagina que agarras tu billetera (Cuenta: Caja, que es un Activo
+así que suma a la izquierda y resta a la derecha) y anotas todos los movimientos de la semana:
+
+##### 1. Empiezas con $1.000 (entra → izquierda)
+##### 2. Vendes algo y cobras $500 (entra → izquierda).
+##### 3. Pagas un flete de $300 (sale → derecha).
+##### 4. Pagas luz por $200 (sale → derecha).
+
+Tu Cuenta T de Caja se ve así:
+
+```
+                CAJA (Activo)
+      DEBE (+)        |        HABER (-)
+  --------------------+--------------------
+       1.000          |          300
+         500          |          200
+  --------------------+--------------------
+  Total: 1.500        |      Total: 500
+  --------------------+--------------------
+  SALDO DEUDOR: 1.000 |
+
+```
+
+##### Sumas todo lo que entró (1.500).
+##### Sumas todo lo que salió (500).
+##### Restas el más grande menos el más chico (1.500 - 500 = 1.000)
+y lo anotas del lado que ganó (la izquierda).
+Ese es tu Saldo: hoy te quedan $1.000 en la billetera.
+
+
+3. prueba del espejo: ¿Cómo se ve una deuda en Cuenta T?
+
+haz lo mismo con Proveedores (es un Pasivo, así que funciona al revés
+la deuda sube por la derecha y baja por la izquierda):
+
+##### 1. Compras mercadería fiada por $800 (sube tu deuda → derecha).
+##### 2. Le pagas una parte de $300 (baja tu deuda → izquierda).
+
+
+```
+            PROVEEDORES (Pasivo)
+      DEBE (-)        |        HABER (+)
+  --------------------+--------------------
+         300          |          800
+  --------------------+--------------------
+  Total: 300          |      Total: 800
+  --------------------+--------------------
+                      |   SALDO ACREEDOR: 500
+
+```
+Debías 800, pagaste 300 → ganó el lado derecho por 500. Todavía debes $500.
+
+##### Si gana la Izquierda (Saldo Deudor): Significa que tienes algo a favor (Activo) o que ya lo gastaste (Gasto/Costo).
+
+##### Si gana la Derecha (Saldo Acreedor): Significa que debes algo (Pasivo/Capital) o que ganaste una venta (Ingreso).
+
+##### Si empatan (0): La cuenta quedó saldada (ya cobraste todo o ya pagaste toda la deuda).
+
+##### La señal de alarma: Si una cuenta como Caja te da saldo a la derecha (acreedor), es físicamente imposible
+significa que gastaste más plata en efectivo de la que tenías en el bolsillo, así que anotaste algo mal
+
+
+
+
+
+### Activos, pasivos, capital, cuenta t, partida doble, libro diario, mayor
+
+piensa en la contabilidad como una fábrica de información
+
+##### !!! la Partida Doble es la regla del juego, el Libro Diario es la cámara de seguridad que graba todo en orden, el Libro Mayor es el archivador que separa cada tema y la Cuenta T es el borrador visual que usamos para hacer cuentas rápido
+
+1. Rol 
+
+Partida Doble:
+La ley física / El método.
+##### Existe para que no se pierda el rastro del dinero
+##### Obliga a que cada hecho tenga un origen (Haber) y un destino (Debe) del mismo valor.
+
+
+Libro Diario:
+El historial cronológico (como un chat de WhatsApp o el historial del banco).
+Existe para saber qué pasó cada día, paso por paso
+Registra la operación completa junta (ej. "Hoy vendí X y me pagaron con Y").
+
+
+Libro Mayor:
+El resumen por tema (una carpeta por cada cuenta).
+Existe porque en el Libro Diario está todo mezclado
+Si quieres saber cuánta plata queda hoy en el Banco
+no puedes leer 1.000 días de historial; vas directo a la carpeta "Banco".
+
+
+Cuenta T
+La versión rápida y visual del Libro Mayor.
+Existe para estudiar, razonar y calcular saldos a mano sin dibujar planillas gigantes
+En la vida real, el sistema contable hace el Mayor automáticamente
+nosotros dibujamos Cuentas T en papel para entenderlo.
+
+
+
+2. Funcionamiento
+
+Imagina que en tu negocio pasan dos cosas hoy:
+
+1. Compras mercadería por $1.000 en efectivo.
+2. Vendes la mitad de esa mercadería por $800 y te pagan en efectivo.
+
+Mira cómo viaja esa información por los 4 niveles
+
+ Real Business Event
+ Apply Double Entry
+ Balances Debit equals
+ Credit rule.
+ Record in General Journal
+ Logs entries chronologically by date.
+ Group in General Ledger Organizes into individual account folders. Post by Account Draw T-Accounts Calculates quick account balance. Visual Worksheet
+
+```
+1. Evento empresarial real ->
+2. Aplicar la regla de la partida doble (débito igual a crédito) ->
+3. Registrar en el diario general (asientos cronológicos por fecha) ->
+4. Trasladar por cuenta ->
+5. Agrupar en el libro mayor (organización en carpetas de cuentas individuales) ->
+6. Hoja de trabajo visual ->
+7. Elaborar cuentas en «T» (para calcular rápidamente el saldo de cada cuenta)
+
+```
+
+
+1. Aplicas la Partida Doble
+Antes de escribir nada, traduces los hechos a Origen (Haber) y Destino (Debe):
+
+• Hecho 1: Entra Mercadería (+$1.000 Debe) / Sale Caja (-$1.000 Haber).
+• Hecho 2: Entra Caja (+$800 Debe) / Sale una Venta (+$800 Haber).
+
+2. Lo anotas en el Libro Diario (La película día por día)
+
+Anotas las operaciones completas una debajo de la otra, ordenadas por fecha:
+
+```
+Fecha	Cuenta						Debe	Haber
+Hoy (1)	Mercadería (sube Activo)	1.000	—
+Hoy (1)	a Caja (baja Activo)			—	1.000
+Hoy (2)	Caja (sube Activo)			800			—
+Hoy (2)	a Ventas (sube Ingreso)			—	800
+```
+
+Problema del Diario: Si miras esa tabla, la cuenta Caja aparece partida en dos renglones distintos. Todavía no ves fácil cuánto te quedó.
+
+3. Pasas los datos al Libro Mayor usando Cuentas T (La foto por cuenta)
+
+Agarras cada cuenta del Diario y la mandas a su propia "alcancía" (Cuenta T) para sumar y restar:
+
+```
+         CAJA                     MERCADERÍA                  VENTAS
+   DEBE   |   HABER            DEBE   |   HABER           DEBE   |   HABER
+  --------+---------          --------+---------         --------+---------
+     800  |  1.000             1.000  |                     —    |    800
+  --------+---------          --------+---------         --------+---------
+
+          | Saldo: 200*       Saldo: 1.000                       | Saldo: 800
+
+```
+
+Si empezaste con $0 en Caja y gastaste $1.000
+la Cuenta T te avisa al instante que te faltan $200
+que debieron venir de algún lado, como un aporte tuyo
+
+
+• La Partida Doble es el idioma (siempre dos lados iguales).
+• El Libro Diario es escribir la historia (qué pasó el lunes, qué pasó el martes).
+• El Libro Mayor (y su dibujo rápido, la Cuenta T) es ordenar la historia por protagonistas (todo lo que le pasó a Caja, todo lo que le pasó a Clientes) para ver cómo terminó cada uno
+
+
+
+
+
+
+### Impuesto al valor agregado: impuesto indirecto que se aplica sobre el consumo de bienes y servicios. En lugar que el consumidor lo pague de manera directa en la agencia tributaia de su localidad
+
+##### Serán las empresas que a lo largo de la cadena productiva lo iran recaudando para después encargarselo a la hacienda.
+##### Ej: una costurera compra herramientas y materias primas para fabricar un vestido. !!! Cada uno de estos objetos pagará un porcentaje de iva
+##### Además de estos articulos, tambien deberá pagar servicios como luz para el local y el mantenimiento de su maquina de coser. Al facturar estos servicios, también estará pagando iva.
+##### A la suma del iva pagado por la costurera al adquirir bienes y servicios se le conoce como iva acreditable o credito fiscal
+
+luz + materia prima + maquinaria = iva acreditable
+
+Si la costurera comprara una mauqina para coser a credito
+ el iva que tendrá que pagar con esta transaccion
+  deberá agruparse en la cuenta iva para acreditar o debito fiscal
+  
+por cada vestido que venda, deberá cobrar a sus clientes un porcentaje de iva
+##### La suma dle iva obtenido en la venta de todos sus vestidos se llama iva trasladado
+##### Si la costurera vendiera uno de sus vestidos a credito, el iva que aun no ha cobrado a su cliente debera agruparse en la cuenta iva por trasladar 
+periodicamnte la costurera deberá liquidar con hacienda
+##### la diferencia entre el iva que pagado en sus compras y el iva que ha cobrado por sus ventas 
+
+##### Si el iva acreditable es mayor que el trasladado, la costurera tendra iva a favor que es un activo circulante, derecho que puede cobrar a hacienda o utilizar en el siguiente ejercicio contable
+##### Si el iva trasladado es mayor que el acreditable, la costurera deberá pagar a hacienda esta diferencia, denominada iva por pagar
+
+El iva se aplica a la venta de bienes y servicios de empresas y profesionales
+arrentamiento de bienes y las importaciones
+
+el porcentaje aplicado dependera de la legislacion
+pueden haber grupos:
+
+iva general: se aplica a la mayoria de los productos
+iva reducido: aplicado a las activdades qeu el pais desea impulsar
+iva exento: agrupa a los rubros que no cargan con este impuesto
+como educación, cultura, alimentos, medicinas
+
+##### El calculo de iva se hace de acuerdo a los lineamientos de la ley tributaria
+
+
+
+#### Rs iva:
+
+impuesto indirecto al consumo
+para un negocio inscripto, funciona como una cuenta de paso
+no es un ingreso ni un gasto propio
+
+##### cobrándose en las ventas y compensándose con lo pagado en las compras
+En Argentina, la alícuota general es del 21% (con reducidas como 10,5% y aumentadas como 27% según el rubro).
+
+##### el consumidor final paga el impuesto y las empresas actúan de intermediarias
+
+##### 1.IVA Crédito Fiscal (en compras): es el IVA que pagás cuando comprás insumos o mercadería
+Contablemente funciona como un derecho / crédito
+##### (saldo a tu favor o compensable) que baja lo que vas a tener que pagar
+
+##### 2. IVA Débito Fiscal (en ventas): es el IVA que le cobrás al cliente cuando vendés
+##### Contablemente funciona como un pasivo (obligación), porque esa plata es del fisco, no tuya
+
+Cómo se liquida y qué cuentas quedan:
+
+Débito > Crédito: te queda un IVA a pagar (pasivo corriente).
+Crédito > Débito: te queda un IVA saldo a favor (crédito fiscal / activo), que se compensa en períodos siguientes o según las reglas aplicables
+
+Ejemplo con 21%
+
+1. Comprás mercadería por $10.000 + IVA ($2.100) → Crédito Fiscal = $2.100.
+2. Vendés por $15.000 + IVA ($3.150) → Débito Fiscal = $3.150.
+3. Posición: $3.150 − $2.100 = $1.050 a pagar (no $3.150).
+
+Cuándo sí pasa a costo/gasto: si sos consumidor final, estás exento o no podés computar ese crédito fiscal
+(por ejemplo, por condición fiscal o comprobante),
+el IVA deja de ser "compensable" y se pega al costo o gasto de la operación
+
+Tipo de comprobante: en Argentina, la discriminación del IVA depende del régimen y del comprobante
+(por ejemplo, factura A discrimina; B/C no lo discriminan en el frente,
+y si necesitás extraerlo de un total con 21%, se divide por 1,21)
+
+Retenciones y percepciones: son pagos a cuenta o adelantos que se cruzan en la liquidación y pueden generar saldos con tratamiento distinto al crédito técnico
+
+
+
+### Libro diario y mayor: dos de los libros contables que de manera obligatoria deben llevar todas las empresas
+
+##### Estos deben registrar y procesar todos los movimientos y operaciones del patrimonio de la empresa
+##### Garantizar a terceros la veracidad de los resultados obtenidos al fungir como un elemento probatorio el cual deberá estar sustentado con documentos que soporten dichas transacciones
+
+Mostrar el estado financiero de la empresa en un momento determinado
+
+#### Libro diario: registro cronologicamente las operaciones que se van efectuando en la empresa 
+Anotar cargos, abonos que intervengan en cada transaccion
+
+```
+papelería sa
+			libro diario
+			periodo ... ...
+fecha | concepto | folio | debe | haber 
+xxx		invent	   116	   1000
+```
+
+Ej: empresa compra hojas de maquinas por 3000 mas iva del 16%
+es igual al 3360 en pago en efectivo
+Al registrar esta operacion en el libro diario
+- se deberá la fecha en que se realizo la operacion
+- el numero de operacion registrada
+- las cuentas involucradas en la operacion
+- para diferenciarlas agregamos un espacio sangria a las cuentas que disminuyen se abonan
+
+como se trata de una compra, el iva se acredita 
+
+- descripcion corta de la operacion concertada
+
+```
+papelería sa
+			libro diario
+			periodo ... ...
+fecha 	| 	concepto 		|  folio  |  debe  |  haber 
+10/03/16
+			+invent	   			116	     1000
+			-iva acred
+				-caja gene
+			compra de hojas maq
+			tamaño cara a provee
+			fact ... pagada efect
+```
+- nombre, numero y vencimiento del documento que ampara la operacion
+condiciones bajo las cuales se concreto la operacion
+ej credito o efectivo
+
+- folio/codigo de cada una de las cuentas que interviene
+- columna debe: escribir el cargo realizado
+- columna haber: abono
+
+
+#### Libro mayor: agrupar las operaciones de cada una de las cuentas contables de la empresa de forma cronologica
+para lograrlo deberas destinar una de sus páginas para cada cuenta
+lo cual permitira visualizar sus movimientos individual y obtener su saldo en cualquier momento 
+
+```
+libro mayor
+cuenta 1101.001 caja general
+
+fecha | nro | descripcion 		| debe | haber | saldo 
+			  +apert soc
+			  + venta fact xxy
+			      - gastos fact yyx
+```
+
+##### Después de anotar en el libro diario la compra de hojas de maquina
+##### Deberas dirigirte en el libro mayor a las cuentas involucradas en la transaccion
+##### Ej, inventario, caja general e iva acreditado para después anotar la fecha en que se realizo la transaccion
+su numero, descripcion corta de la operacion realizada
+asi como el nombre y códgio del documento que la soporta
+el cargo realizado en su respectivo abono y el balance final de cada cuenta
+Al registrar las operaciones en los libros contables
+evitar alterar su orden cronologico
+dejar renglones en blanco, de ser así deberas inutilizarlos
+hacer raspaduras o enmendaduras o arrancar folios y hojas
+
+##### Para que los libros contables tengan un valor legal, deberan certificarse siguiendo los procedimientos establecidos por la entidad reguladora mercanatil 
+
+
+
+### libro diario componentes 
+fecha, el número de asiento, las cuentas afectadas (con su código o nombre), el concepto o leyenda, los importes en el Debe y el Haber, y las referencias de control/respaldo
+
+##### no agrupa por tema (eso es del Mayor), sino que deja constancia de qué pasó, cuándo, qué cuentas se movieron y cuánto bajo partida doble
+
+Encabezado del libro: razón social o nombre de la empresa, nombre del libro, período/ejercicio y numeración secuencial (o folio).
+
+Fecha: día, mes y año de la operación para mantener el orden cronológico
+
+Número de asiento: correlativo que identifica cada registro (útil para auditar, referenciar o hacer ajustes).
+
+Cuentas contables (y código): las cuentas involucradas; por convención se anotan primero las que van al Debe y luego las del Haber (en algunas cátedras/sistemas también se suma una columna de variación patrimonial o folio del Mayor).
+
+Debe y Haber: columnas de importes donde el total debitado tiene que igualar al total acreditado en cada asiento
+
+Concepto / leyenda y respaldo: descripción breve de la transacción (y, en la práctica, referencia al comprobante, como factura, recibo o remito).
+
+Ej: cobro de $2.000 de una venta a crédito
+
+```
+Fecha		N.º		Cuenta / Concepto					Debe	Haber
+15/12/2026
+			14		Caja / Banco						$2.000	
+15/12/2026
+			14		Clientes (Deudores por ventas)				$2.000
+					S/ recibo X: cobro de venta a crédito
+
+```
+
+1. Registrar: anotás el asiento apenas ocurre el hecho económico, verificando que Debe = Haber.
+
+2. Clasificar: pasás esos movimientos a cada cuenta en el Libro Mayor (o a las cuentas T para razonar saldos).
+
+3. Cerrar/ajustar: al final del período se suman asientos de apertura, operativos, de ajuste y de cierre. En Argentina, la forma de llevarlo (encuadernado, hojas móviles o medios electrónicos y subdiarios) depende del encuadre comercial/societario y del sistema de registración
+
+
+#### Variaciones y saldos del libro diario 
+
+regla visual basada en la ecuación patrimonial: Izquierda contra Derecha
+Lo que suma del lado izquierdo va al Debe
+lo que suma del lado derecho va al Haber.
+
+• Equipo Izquierdo (Debe): Activos (lo que tenés o te deben) y Gastos/Pérdidas (lo que consumís).
+	• Si sube (+): va al Debe.
+	• Si baja (-): cruza al Haber.
+
+	
+• Equipo Derecho (Haber): Pasivos (lo que debés), Patrimonio Neto (capital) e Ingresos/Ganancias (lo que facturás).
+	• Si sube (+): va al Haber.
+	• Si baja (-): cruza al Debe.
+
+```
+Tipo de cuenta		Si SUBE (+)	  Si BAJA (-) 	  Ej
+Activo (+A / -A)		debe        haber         caja, banco, mercaderias, clientes
+
+gasto/perdida +rn      deb        cada nunca baja alquileres perdidos, sueldos, luz
+
+Pasivo (+P / -P)      haber         debe          proveedores, sueldos a pagar, prestamos 
+
+patrimonio neto       haber        debe           capital social, resultados acumulados 
+(+pn/-pn)
+
+ingreso/ganancias +rp
+```
+
+
+3. sacar el + y -
+
+Ante cualquier operación, no pienses en reglas; hacete estas tres preguntas en orden:
+
+¿Qué entra o qué mejora para mí?
+(Ej: entra plata, entra mercadería, o me saco una deuda de encima).
+Si entra algo que es mío (+A) o pago una deuda (-P), eso va al Debe.
+
+Qué sale o qué compromiso asumo? 
+(Ej: sale plata, entrego mercadería, o me quedo debiendo).
+Si sale algo mío (-A) o nace una deuda (+P), eso va al Haber.
+
+Hubo ganancia o consumo puro?
+Si vendiste o ganaste algo (+RP / Ganancia), siempre al Haber.
+Si gastaste en un servicio o algo que ya se consumió (+RN / Pérdida), siempre al Debe.
+
+
+Ej:
+
+• Comprás mercadería en efectivo ($1.000):
+	• Entra mercadería (+A) → Debe
+	• Sale plata de Caja (-A) → Haber
+
+• Pagás una deuda a un proveedor con transferencia ($500):
+	• Te sacás la deuda de encima (-P) → Debe
+	• Sale plata del Banco (-A) → Haber
+	
+• Pagás el alquiler del mes en efectivo ($800):
+	• Consumís un servicio/gasto (+RN) → Debe
+	• Sale plata de Caja (-A) → Haber
+
+• Vendés a crédito / fiado ($2.000):
+	• Nace el derecho a cobrarle al cliente (+A) → Debe
+	• Generás un ingreso por venta (+RP) → Haber	
+
+
+
+
+### libro mayor componentes
+
+el nombre y código de la cuenta, la fecha de cada movimiento, el concepto o detalle, la referencia al asiento del Libro Diario
+las columnas de Debe y Haber, y el saldo acumulado (deudor o acreedor).
+
+Si el Libro Diario es una película cronológica de todo lo que pasa en la empresa
+
+##### el Libro Mayor es una carpeta individual para cada cuenta (como una cuenta T formalizada) que te muestra su historial y cuánto queda al final
+
+• Encabezado de la cuenta: Nombre exacto de la cuenta (ej. Caja, Deudores por Ventas, Proveedores) y su código del plan de cuentas.
+• Fecha: Día, mes y año en que ocurrió el movimiento (copiado del Libro Diario).
+• Concepto o detalle: Breve descripción del motivo del movimiento o la contrapartida (ej. Cobro a cliente s/ Recibo X).
+• Referencia (Folio o N.º de Asiento): Número de asiento del Libro Diario de donde proviene el dato; sirve para rastrear y auditar si hay errores.
+• Debe: Columna donde se vuelcan todos los importes debitados a esa cuenta en el Diario.
+
+Ej: continuando con la cuenta Deudores por Ventas
+
+Imaginá que le vendiste a un cliente por $5.000 y luego te pagó $2.000:
+
+```
+Fecha		N.º Asiento	Concepto				Debe		Haber		Saldo
+
+10/12/2026	08	Venta a crédito s/ Factura A	$5.000		—			$5.000 (Deudor)
+
+15/12/2026	14	Cobro parcial s/ Recibo X			—		$2.000		$3.000 (Deudor)
+
+```
+
+Relación con la Cuenta T
+
+• En el estudio / borrador: Usás la Cuenta T (solo el nombre arriba, Debe a la izquierda y Haber a la derecha) para pensar rápido y sacar el saldo mentalmente.
+• En la contabilidad formal: Es exactamente esa misma lógica, pero volcada en una planilla con fecha, referencia al Diario y saldo paso a paso para poder armar después el Balance de Sumas y Saldos.
+
+
+
+#### Variaciones y saldos del libro mayor 
+
+el Mayor no crea movimientos nuevos, solo es una calculadora individual por cuenta
+
+El signo depende del "equipo" al que pertenece la cuenta, no del lado donde lo anotes.
+
+1. filtro visual: ¿Qué hace cada columna en el Mayor?
+
+Cada cuenta en el Mayor tiene su "lado natural" (donde suma) y su "lado contrario" (donde resta):
+
+• Cuentas del Equipo Izquierdo (Activos y Gastos):
+	• Su casa es el Debe → Todo lo que cae en el Debe SUMA (+).
+	• Su lado contrario es el Haber → Todo lo que cae en el Haber RESTA (-).
+	• Fórmula mental: Saldo = Debe - Haber (siempre te da Saldo Deudor o cero).
+
+	
+• Cuentas del Equipo Derecho (Pasivos, Patrimonio Neto e Ingresos):
+	• Su casa es el Haber → Todo lo que cae en el Haber SUMA (+).
+	• Su lado contrario es el Debe → Todo lo que cae en el Debe RESTA (-).
+	• Fórmula mental: Saldo = Haber - Debe (siempre te da Saldo Acreedor o cero).
+
+
+Equipo de la cuenta  				  | 	Si el dato viene en el Debe | si viene del haber | saldo normal
+Activos y Gastos (Caja, Clientes, Luz)     SUMA (+)							RESTA (-)  			Deudor
+Pasivos, PN e Ingresos (Proveedores, Ventas)	RESTA (-)                 SUMA (+)             acreedor
+
+
+2. como una cuenta corriente
+
+Cuenta Caja (Activo → Equipo Izquierdo)
+
+Funciona exactamente igual que la app de tu banco:
+Entran $10.000 (en el Diario fue al Debe) → Suma (+) → Tenés $10.000.
+
+Pagás $3.000 (en el Diario fue al Haber) → Resta (-) → Te quedan $7.000.
+
+
+Cuenta Proveedores (Pasivo → Equipo Derecho)
+
+Comprás fiado por $8.000 (en el Diario fue al Haber) → Suma deuda (+) → Debés $8.000.
+Pagás $5.000 a cuenta (en el Diario fue al Debe) → Resta deuda (-) → Ahora debés $3.000
+
+
+3. truco de control rápido (sin pensar)
+
+Cuando pasás datos del Diario al Mayor:
+
+Copiá el número en la misma columna: Si en el Diario estaba en el Debe, va al Debe del Mayor. Si estaba en el Haber, va al Haber.
+
+Mirá si coincide con su "casa":
+	• ¿Es algo que tenés o gastaste (Activo/Gasto) y está en el Debe? Sumalo. ¿Está en el Haber? Restalo.
+	• ¿Es algo que debés o ganaste (Pasivo/Ingreso) y está en el Haber? Sumalo. ¿Está en el Debe? Restalo
+
+	
+
+
+
+## Actividad 2
+
+Identifica las cuentas que intervienen en las operaciones realizadas por la
+empresa y regístralas respetando el principio de partida doble.
+
+1. ejercicios
+
+A. Un panadero compra a crédito una batidora industrial con un valor
+de $25,000.00. Si por la compra de este artículo debe pagar un 16%
+de IVA:
+• ¿Cuánto dinero deberá pagar por el IVA? __________________
+• ¿Cuál es el valor final de la batidora? ______________________
+• Escribe el nombre de las cuentas involucradas en esta
+transacción y los cargos o abonos que le correspondan a cada
+una de ellas utilizando la cuenta T
+
+```
+Cargo | abono 
+
+```
+
+```
+Cargo | abono 
+
+```
+
+```
+Cargo | abono 
+
+```
+
+
+B. Una papelería adquiere un pedido de plumas con un valor de
+$2,500.00 más 15% de IVA, cantidad que paga al proveedor con un
+cheque.
+• ¿Cuánto dinero deberá pagar por el IVA? __________________
+• ¿Cuál es el valor final del pedido? _________________________
+• Escribe el nombre de las cuentas involucradas en esta
+transacción y los cargos o abonos que le correspondan a cada
+una de ellas utilizando la cuenta T.
+
+
+
+```
+Cargo | abono 
+
+```
+
+```
+Cargo | abono 
+
+```
+
+```
+Cargo | abono 
+
+``` 
+
+
+C. El encargado de caja de un restaurante cobra $970.00 a una de las
+mesas por su consumo. Esta cantidad ya incluye 9% de IVA. Si los
+clientes pagan con efectivo:
+• ¿Cuánto pagaron por el IVA? _____________________________
+• ¿Cuál es el valor de su cuenta sin IVA? _____________________
+• Escribe el nombre de las cuentas involucradas en esta
+transacción y los cargos o abonos que le correspondan a cada
+una de ellas utilizando la cuenta T
+
+
+```
+Cargo | abono 
+
+```
+
+```
+Cargo | abono 
+
+```
+
+```
+Cargo | abono 
+
+```
+
+
+
+d. Una agencia automotriz vende una camioneta a crédito con un valor
+de $400,000.00 más 12% de IVA.
+• ¿Cuánto dinero deberá pagar el cliente por el IVA?
+__________________________________________________________
+• ¿Cuál es el valor final de la camioneta? ___________________
+• Escribe el nombre de las cuentas involucradas en esta
+transacción y los cargos o abonos que le correspondan a cada
+una de ellas utilizando la cuenta T.
+
+```
+Cargo | abono 
+
+```
+
+```
+Cargo | abono 
+
+```
+
+```
+Cargo | abono 
+
+```
+
+
